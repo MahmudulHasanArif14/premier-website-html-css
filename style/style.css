@@ -1,0 +1,532 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Adding Fonts */
+@font-face {
+    font-family: 'MonumentExtended';
+    src: url('../fonts/MonumentExtended-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'MonumentExtended';
+    src: url('../fonts/MonumentExtended-Ultrabold.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #F8F8F8;
+    font-family: 'Roboto', sans-serif;
+}
+
+.main {
+    position: relative;
+    padding-top: 0.1px;
+    /* to fix the navbar overlapping issue */
+
+}
+
+.navbar {
+    width: 100%;
+    height: 12vh;
+    background-color: #F8F8F8;
+    margin-top: 40px;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.navbar h1 {
+    height: 100%;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: MonumentExtended;
+}
+
+
+
+
+.navbar h2 {
+    height: 100%;
+    width: 25%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1. 4rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 2px solid black;
+
+
+
+}
+
+.navbar h2:nth-last-child(1) {
+    width: 10%;
+}
+
+.center {
+    position: relative;
+    height: 80vh;
+    width: 100%;
+    padding: 4vw;
+}
+
+.content {
+    width: 100%;
+    height: 100%;
+
+    position: relative;
+
+
+}
+
+.content video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 55%;
+    padding: 3vw;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.158);
+    backdrop-filter: blur(2 px);
+
+}
+
+.overlay-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2vw;
+}
+
+.overlay-bottom-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 2px solid white;
+    padding: 1vw 0;
+}
+
+.overlay-content h1 {
+    font-size: 2vw;
+    font-family: MonumentExtended;
+}
+
+.overlay-content h2 {
+    font-size: 1vw;
+    font-family: MonumentExtended;
+    padding: 2vw 2.2vw;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border: 1px solid white;
+    border-bottom: 2px solid white;
+
+}
+
+
+
+
+.overlay-bottom-content h4 {
+    font-size: 1.3vw;
+    font-weight: 500;
+
+}
+
+.overlay-bottom-content img {
+    height: 3vw;
+}
+
+
+
+.scrollable-content {
+    height: 40vh;
+    width: 100%;
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    margin: 2vw 0;
+}
+
+.container {
+    width: 110%;
+    height: 100%;
+    display: inline-block;
+    animation: anime 10s linear infinite;
+    -webkit-animation: anime 10s linear infinite;
+}
+
+.container img {
+    width: 18%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0vw 1vw;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    object-position: 30% 0;
+}
+
+
+
+
+.alphabet {
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2vw;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+.alphabet h5 {
+    font-size: 1.7vw;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-style: italic;
+    border-bottom: 2px solid black;
+    letter-spacing: 4px;
+    margin-right: 1vw;
+}
+
+.alphabet h6 {
+    font-size: 1vw;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-style: italic;
+    padding: 0.2vw 0.4vw;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid rgba(0, 0, 0, 0);
+    -webkit-transition: all 0.3s ease;
+    -moz-transition: all 0.3s ease;
+    -ms-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+}
+
+.alphabet h6:hover {
+    border: 2px solid black;
+}
+
+
+
+.page2 {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3vw 5.9vw 0vw 10vw;
+}
+
+.page2-left {
+    height: 100%;
+    width: 70%;
+    background-image: url('../Assets/left.png');
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+.page2-right {
+    height: 100%;
+    width: 80%;
+}
+
+.page2-right img {
+    width: 100%;
+    height: 80%;
+    object-fit: contain;
+}
+
+.page2-right-container {
+
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    gap: .5vw;
+}
+
+.page2-right-container h4 {
+    line-height: 1.3;
+    width: 40%;
+    font-size: 1.3vw;
+    font-family: Roboto;
+    font-weight: 500;
+    padding: 0vw 1.6vw;
+}
+
+
+
+.page2-right-container p {
+    line-height: 1.3;
+    width: 40%;
+    font-size: 1vw;
+    font-family: Roboto;
+    font-weight: 400;
+    padding: 0.2vw 1.4vw;
+}
+
+.shot {
+    width: 100%;
+    
+}
+
+.shot h1 {
+    font-size: 2vw;
+    font-weight: 600;
+    font-family: MonumentExtended;
+    margin-top: 3vw;
+    margin-left: 10vw;
+    margin-bottom: 3vw;
+    padding: 1rem;
+}
+
+
+.shot-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+        
+}
+
+.shot-left img {
+    max-width: 50rem;
+    object-fit: cover;
+    
+}
+
+.shot-left{
+    width: 100%;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+}
+
+.shot-left h5 {
+    width: 60%;
+    font-size: 2rem;
+    font-family: Roboto;
+    font-weight: 400; 
+}
+
+
+.shot-right {
+    width: 100%;
+}
+
+.shot-right img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.bottom{
+    width: 100%;
+    margin-top: 4rem;
+}
+.shot img{
+    padding:0 5rem;
+    width: 100%;
+    object-fit: cover;
+    
+}
+
+
+
+.updates{
+    width: 100%;
+    padding: 5rem 0vw;
+    text-align: center;
+}
+.updates h1{
+    font-size: 2.5rem;
+    font-family: MonumentExtended;
+    margin-bottom: 3rem;
+}
+
+.element{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 2px solid black;
+}
+
+.elem-left{
+    width: 65%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15rem;
+    
+}
+
+.element>h4{
+    font-size: 1.5rem;
+    font-family: Roboto;
+    font-weight: 500;
+    width: 10%;
+    padding: 2rem 5rem;
+}
+
+.elem-left h5{
+    text-align: left;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    font-family: Roboto;
+    font-weight: 700;
+    padding: 0.1rem 1rem;
+   
+}
+.elem-left img{
+    width:6rem;
+    height: 6rem;
+    object-position: 50% 0%;
+    border-radius: 50%;
+    object-fit: cover;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+
+
+
+.elem-left p{
+    text-align: left;
+    font-size: 1rem;
+    font-family: Roboto;
+    font-weight: 700;
+    
+    padding: 0rem 1rem;
+}
+
+
+
+
+
+.element:last-child{
+    border-bottom: 2px solid black; 
+}
+
+
+
+
+
+
+
+
+/* footer */
+
+footer {
+    width: 100%;
+    height: 20vh;
+   padding: 4rem 0;
+}
+.upper-content {
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+.left{
+    width: 100%;
+    height: 12rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    border-right: 3px solid black;
+    padding: 0 2rem;
+}
+.middle{
+    width: 100%;
+    height: 12rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-right: 3px solid black;
+    padding: 0 2rem;
+}
+.middle h2{
+    font-size: 1.5rem;
+    font-family: Roboto;
+    font-weight: 500;
+  
+  
+}
+.right{
+    width: 100%;
+    height: 12rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    padding: 0 2rem;
+}
+
+
+
+@keyframes anime {
+    from {
+        transform: translateX(0);
+
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+
+}
